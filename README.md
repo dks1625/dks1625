@@ -6,6 +6,11 @@ I build backend services, data-driven applications and practical AI workflows. I
 
 My recent projects explore distributed job processing, MCP-based tool integration, retrieval-augmented generation and deep-learning-based text classification.
 
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dks1625&show_icons=true&hide_border=true&theme=transparent" alt="GitHub profile statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dks1625&layout=compact&hide_border=true&theme=transparent" alt="Most used languages on GitHub" />
+</p>
+
 ## 🛠️ Tech Stack
 
 **Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Perl](https://img.shields.io/badge/Perl-39457E?style=flat&logo=perl&logoColor=white)
@@ -27,7 +32,7 @@ My recent projects explore distributed job processing, MCP-based tool integratio
 ## Featured projects
 
 ### [Airline Tweet Sentiment — CNN + LSTM](https://github.com/dks1625/airline-sentiment-cnn-lstm)
-A Keras text classifier that labels US airline tweets as negative, neutral or positive using a 1D CNN and bidirectional LSTM. Evaluated on a held-out set of 2,196 tweets, achieving 77.2% accuracy and 0.718 macro F1.
+A Keras text classifier that labels US airline tweets as negative, neutral or positive using a 1D CNN and bidirectional LSTM. Evaluated on a held-out set of 2,196 tweets, achieving 77.2% accuracy and 0.718 macro F1. [View the evaluation plot](https://github.com/dks1625/airline-sentiment-cnn-lstm/blob/main/results.png).
 
 **Stack:** Python · TensorFlow · Keras · CNN · BiLSTM · NLP · Text Classification
 
@@ -45,6 +50,10 @@ A Django-based job processing service with a REST API, Redis Streams, independen
 A Python MCP server exposing US National Weather Service alerts and forecasts over STDIO and Streamable HTTP. Includes bearer-token middleware, health checks, Docker support, GitHub Actions CI and an Azure Container Apps Bicep template. The project has been tested locally; Azure deployment has not been performed.
 
 **Stack:** Python · MCP · httpx · Docker · GitHub Actions · Azure Bicep · pytest · Ruff
+
+## Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-dks1625-181717?style=flat&logo=github&logoColor=white)](https://github.com/dks1625)
 
 ## Areas I'm exploring
 
