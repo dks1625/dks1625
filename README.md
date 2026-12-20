@@ -26,25 +26,25 @@ I bring 5+ years of experience working on enterprise software and enjoy taking f
 
 ## Featured projects
 
-### [TasQ — Background Job Processing Service](https://github.com/dks1625/TasQ) · [Architecture](https://github.com/dks1625/TasQ#architecture)
-A Django-based job processing service with a REST API, Redis Streams, independent workers and PostgreSQL-backed job state. Implements idempotent submissions, retry backoff, worker recovery, lease-safe completion and database-to-broker reconciliation. Includes a React and TypeScript dashboard. [View the workflow diagram](https://drive.google.com/file/d/1RmuUh4VaPLdKCUKJtXs-xDxKi0K5JB3F/view?usp=sharing).
+### [Airline Tweet Sentiment — CNN + LSTM](https://github.com/dks1625/airline-sentiment-cnn-lstm) · [Architecture](https://github.com/dks1625/airline-sentiment-cnn-lstm#architecture)
+A Keras text classifier that labels US airline tweets as negative, neutral or positive using a 1D CNN and bidirectional LSTM. Evaluated on a held-out set of 2,196 tweets, achieving 77.2% accuracy and 0.718 macro F1. [View the evaluation plot](https://github.com/dks1625/airline-sentiment-cnn-lstm/blob/main/results.png).
 
-**Stack:** Python · Django REST Framework · PostgreSQL · Redis Streams · React · TypeScript · Docker
+**Stack:** Python · TensorFlow · Keras · CNN · BiLSTM · NLP · Text Classification
 
 ### [Support Ticket Triage Agent](https://github.com/dks1625/support-ticket-triage-agent) · [Architecture](https://github.com/dks1625/support-ticket-triage-agent#architecture)
 A local-first support workflow built with LangGraph and Ollama. Classifies tickets, retrieves runbook guidance using BM25 plus dense-vector search with weighted Reciprocal Rank Fusion, drafts investigation notes and customer holding replies, and routes high-severity or questionable cases for human approval. Includes evaluation workflows and optional LangSmith tracing.
 
 **Stack:** Python · FastAPI · LangGraph · LangChain · Ollama · ChromaDB · BM25 · LangSmith
 
+### [TasQ — Background Job Processing Service](https://github.com/dks1625/TasQ) · [Architecture](https://github.com/dks1625/TasQ#architecture)
+A Django-based job processing service with a REST API, Redis Streams, independent workers and PostgreSQL-backed job state. Implements idempotent submissions, retry backoff, worker recovery, lease-safe completion and database-to-broker reconciliation. Includes a React and TypeScript dashboard. [View the workflow diagram](https://drive.google.com/file/d/1RmuUh4VaPLdKCUKJtXs-xDxKi0K5JB3F/view?usp=sharing).
+
+**Stack:** Python · Django REST Framework · PostgreSQL · Redis Streams · React · TypeScript · Docker
+
 ### [Weather MCP Server](https://github.com/dks1625/weather-mcp-server) · [Architecture](https://github.com/dks1625/weather-mcp-server#architecture)
 A Python MCP server exposing US National Weather Service alerts and forecasts over STDIO and Streamable HTTP. Includes bearer-token middleware, health checks, Docker support, GitHub Actions CI and an Azure Container Apps Bicep template.
 
 **Stack:** Python · MCP · httpx · Docker · GitHub Actions · Azure Bicep · pytest · Ruff
-
-### [Airline Tweet Sentiment — CNN + LSTM](https://github.com/dks1625/airline-sentiment-cnn-lstm) · [Architecture](https://github.com/dks1625/airline-sentiment-cnn-lstm#architecture)
-A Keras text classifier that labels US airline tweets as negative, neutral or positive using a 1D CNN and bidirectional LSTM. Evaluated on a held-out set of 2,196 tweets, achieving 77.2% accuracy and 0.718 macro F1. [View the evaluation plot](https://github.com/dks1625/airline-sentiment-cnn-lstm/blob/main/results.png).
-
-**Stack:** Python · TensorFlow · Keras · CNN · BiLSTM · NLP · Text Classification
 
 ## Connect
 
