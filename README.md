@@ -2,42 +2,50 @@
 
 **Software Engineer | Backend Systems | Applied AI**
 
-I’m a Software Engineer with 5+ years of experience building and supporting enterprise software. My work spans backend development, API integrations, data automation, database optimization and production support.
+I build backend services, data-driven applications and practical AI workflows. I have 5+ years of experience working on enterprise software, including backend development, API integrations, database optimization, automation and production support.
 
-Recently, I’ve been building practical AI systems with LLMs, RAG, hybrid search, agent workflows and the Model Context Protocol (MCP).
+My recent projects explore distributed job processing, MCP-based tool integration, retrieval-augmented generation and deep-learning-based text classification.
 
-## What I work with
+## Tech stack
 
-- **Languages:** Python, SQL, Java, Perl
-- **Backend:** Django, FastAPI, REST APIs, SOAP
-- **AI / ML:** LangChain, LangGraph, RAG, BM25, Sentence Transformers, scikit-learn
-- **Data & storage:** PostgreSQL, SQL Server, Redis, ChromaDB
-- **Tools & infrastructure:** Docker, GitHub Actions, Azure, Bicep, Ollama, LangSmith, MCP
+- **Languages:** Python, SQL, TypeScript, JavaScript, Perl
+- **Backend:** Django, Django REST Framework, FastAPI, REST APIs, SOAP
+- **AI / ML:** LangChain, LangGraph, RAG, BM25, ChromaDB, Ollama, TensorFlow, Keras, scikit-learn
+- **Databases & messaging:** PostgreSQL, SQL Server, Redis Streams, SQLite
+- **Cloud & DevOps:** Docker, GitHub Actions, Azure, Azure Bicep, CI
+- **Protocols & tooling:** Model Context Protocol (MCP), Git, pytest, Ruff, LangSmith
 
 ## Featured projects
 
+### [TasQ — Background Job Processing Service](https://github.com/dks1625/TasQ)
+A Django-based job processing service with a REST API, Redis Streams, independent workers and PostgreSQL-backed job state. Implements idempotent submissions, retry backoff, worker recovery, lease-safe completion and database-to-broker reconciliation. Includes a React and TypeScript dashboard.
+
+**Stack:** Python · Django REST Framework · PostgreSQL · Redis Streams · React · TypeScript · Docker
+
 ### [Support Ticket Triage Agent](https://github.com/dks1625/support-ticket-triage-agent)
-An AI-assisted support workflow built with LangGraph. Combines BM25 keyword search and dense-vector retrieval, drafts investigation notes and responses, and keeps human approval in the loop.
+A local-first support workflow built with LangGraph and Ollama. Classifies tickets, retrieves runbook guidance using BM25 plus dense-vector search with weighted Reciprocal Rank Fusion, drafts investigation notes and customer holding replies, and routes high-severity or questionable cases for human approval. Includes evaluation workflows and optional LangSmith tracing.
 
-**Focus:** Python · FastAPI · LangGraph · RAG · ChromaDB · BM25 · LangSmith
+**Stack:** Python · FastAPI · LangGraph · LangChain · Ollama · ChromaDB · BM25 · LangSmith
 
-### [TasQ — Background Job Processing](https://github.com/dks1625/TasQ)
-A background job processing service focused on reliable asynchronous execution, with Redis Streams, worker processing, retries, recovery and idempotent job submission.
+### [Weather MCP Server](https://github.com/dks1625/weather-mcp-server)
+A Python MCP server exposing US National Weather Service alerts and forecasts over STDIO and Streamable HTTP. Includes bearer-token middleware, health checks, Docker support, GitHub Actions CI and an Azure Container Apps Bicep template. The project has been tested locally; Azure deployment has not been performed.
 
-**Focus:** Python · Django · Redis Streams · PostgreSQL · Docker
+**Stack:** Python · MCP · httpx · Docker · GitHub Actions · Azure Bicep · pytest · Ruff
 
-### [Weather MCP Server](https://github.com/dks1625/weather)
-A Python MCP server that exposes National Weather Service alerts and forecasts through STDIO and Streamable HTTP transports, with authentication, containerization and Azure deployment preparation.
+### [Airline Tweet Sentiment — CNN + LSTM](https://github.com/dks1625/airline-sentiment-cnn-lstm)
+A Keras text classifier that labels US airline tweets as negative, neutral or positive using a 1D CNN and bidirectional LSTM. Evaluated on a held-out set of 2,196 tweets, achieving 77.2% accuracy and 0.718 macro F1.
 
-**Focus:** Python · MCP · API integration · Docker · GitHub Actions · Azure · Bicep
+**Stack:** Python · TensorFlow · Keras · CNN · BiLSTM · NLP · Text Classification
 
-## Current interests
+## Areas I'm exploring
 
-- Designing reliable backend and distributed systems
-- Building useful LLM, RAG and agent-based applications
-- Retrieval quality, evaluation and observability
-- System design and cloud-native development
+- Backend architecture and distributed systems
+- Reliable asynchronous processing and fault recovery
+- LLM applications, RAG and agent workflows
+- Retrieval evaluation and observability
+- MCP and practical AI tool integration
+- Cloud deployment and CI/CD
 
 ---
 
-I enjoy turning practical engineering problems into systems that are understandable, testable and reliable.
+I like building systems that solve concrete problems and can be understood, tested and operated.
