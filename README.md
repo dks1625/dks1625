@@ -6,11 +6,6 @@ I build backend services, data-driven applications and practical AI workflows. I
 
 My recent projects explore distributed job processing, MCP-based tool integration, retrieval-augmented generation and deep-learning-based text classification.
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dks1625&show_icons=true&hide_border=true&theme=transparent" alt="GitHub profile statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dks1625&layout=compact&hide_border=true&theme=transparent" alt="Most used languages on GitHub" />
-</p>
-
 ## 🛠️ Tech Stack
 
 **Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=databricks&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Perl](https://img.shields.io/badge/Perl-39457E?style=flat&logo=perl&logoColor=white)
@@ -42,7 +37,7 @@ A local-first support workflow built with LangGraph and Ollama. Classifies ticke
 **Stack:** Python · FastAPI · LangGraph · LangChain · Ollama · ChromaDB · BM25 · LangSmith
 
 ### [TasQ — Background Job Processing Service](https://github.com/dks1625/TasQ) · [Architecture](https://github.com/dks1625/TasQ#architecture)
-A Django-based job processing service with a REST API, Redis Streams, independent workers and PostgreSQL-backed job state. Implements idempotent submissions, retry backoff, worker recovery, lease-safe completion and database-to-broker reconciliation. Includes a React and TypeScript dashboard.
+A Django-based job processing service with a REST API, Redis Streams, independent workers and PostgreSQL-backed job state. Implements idempotent submissions, retry backoff, worker recovery, lease-safe completion and database-to-broker reconciliation. Includes a React and TypeScript dashboard. [Watch the TasQ demo](https://drive.google.com/file/d/1RmuUh4VaPLdKCUKJtXs-xDxKi0K5JB3F/view?usp=sharing).
 
 **Stack:** Python · Django REST Framework · PostgreSQL · Redis Streams · React · TypeScript · Docker
 
@@ -53,7 +48,7 @@ A Python MCP server exposing US National Weather Service alerts and forecasts ov
 
 ## Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-dks1625-181717?style=flat&logo=github&logoColor=white)](https://github.com/dks1625)
+[![GitHub](https://img.shields.io/badge/GitHub-dks1625-181717?style=flat&logo=github&logoColor=white)](https://github.com/dks1625) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Devesh%20Shukla-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devesh-shukla-manit/) [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:deveshshukla1625@gmail.com)
 
 ## Areas I'm exploring
 
